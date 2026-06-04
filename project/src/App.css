@@ -1,0 +1,15 @@
+.navegacion{
+  display: flex;
+  flex-direction: row;
+  margin: 20px;
+}
+#containerEmpleos{
+  background-color: #fff;
+}
+.cartaEmpleo{
+  color: #000;
+  border: solid 2px #0000ff;
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+}

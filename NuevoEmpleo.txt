@@ -1,0 +1,15 @@
+Replicar app de empleos:
+
+crear BD --> postgres (usuarios, empleos, 
+
+Crear login--> js
+
+pag principal --> hmtl,js,react
+
+backend --> pyton
+
+
+
+
+
+
