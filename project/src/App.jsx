@@ -1,3 +1,4 @@
+//Se usa jsx como lenguaje
 // import { useState } from 'react'
 import './App.css'
 
@@ -5,10 +6,13 @@ function App() {
 
   return (
     <>
+    <header>
+      <div className="logo.container">
+        <img className="logo-r" src="../public/Empleo_logo.png" alt="logo-r" />
+       </div>
+    
+    </header>
     <nav className='navegacion'>
-       <h1>
-        Nuevo Empleo
-      </h1>
       <div className='containerUsuario'>
         <p>Usuario</p>
       </div>

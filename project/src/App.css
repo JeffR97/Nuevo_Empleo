@@ -13,3 +13,13 @@
   height: auto;
   border-radius: 10px;
 }
+
+.logo-r {
+  width: 300px;
+  background-color: white;
+  ;
+}
+
+body {
+  background-color: #fff;
+}
